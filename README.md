@@ -24,6 +24,7 @@
 - 🔧 I run **[Mayo Fix Tech](https://mayofixtech.com)**: computer repair, WordPress sites and custom software. <sub><i>Llevo Mayo Fix Tech: reparación de computadoras, sitios en WordPress y sistemas a medida.</i></sub>
 - 🐍 Mostly **Python and Java**, and I get around fine in **C++, JavaScript, SQL and MATLAB**. <sub><i>Programo sobre todo en Python y Java, y me muevo bien entre C++, JavaScript, SQL y MATLAB.</i></sub>
 - 🤖 I enjoy hardware: **PICAXE microcontrollers**, sensors and line-following robots. <sub><i>Me gusta lo que toca el fierro: microcontroladores PICAXE, sensores y robots que siguen una línea.</i></sub>
+- 📺 I brought **Android 10 (LineageOS 17.1)** to the Raspberry Pi 3 from public sources, with a ready-to-flash image: **[rpi3-android10-bsp](https://github.com/Erica4fr/rpi3-android10-bsp)**. <sub><i>Llevé Android 10 (LineageOS 17.1) a la Raspberry Pi 3 desde el código público, con una imagen lista para grabar.</i></sub>
 - 🐧 Daily driver: **Arch Linux**. Every project ships with its documentation. <sub><i>Trabajo a diario en Arch Linux y escribo cada proyecto con su documentación.</i></sub>
 - 📬 Let's talk: **[mayofixtech.com](https://mayofixtech.com)** <sub><i>¿Hablamos? mayofixtech.com</i></sub>
 
